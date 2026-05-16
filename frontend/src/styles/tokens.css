@@ -1,0 +1,46 @@
+:root {
+  --color-canvas: #000000;
+  --color-surface-1: #15181e;
+  --color-surface-2: #1c2128;
+  --color-surface-3: #2a3039;
+  --color-hairline: rgba(178, 182, 189, 0.1);
+  --color-hairline-soft: rgba(178, 182, 189, 0.06);
+  --color-ink: #ffffff;
+  --color-ink-muted: #b2b6bd;
+  --color-ink-subtle: #656a76;
+  --color-accent-blue: #1060ff;
+  --color-inverse-canvas: #ffffff;
+  --color-inverse-ink: #000000;
+  --color-product-terraform: #7b42bc;
+  --color-product-vault: #ffcf25;
+  --color-product-waypoint: #14c6cb;
+  --color-product-vagrant: #1868f2;
+  --color-product-nomad: #06d092;
+  --color-product-consul: #e03875;
+  --color-product-boundary: #f24c53;
+  --color-semantic-error: #e03875;
+  --color-semantic-success: #06d092;
+  --radius-xs: 4px;
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --radius-xxl: 24px;
+}
+
+:root[data-theme='light'] {
+  --color-canvas: #ffffff;
+  --color-surface-1: #f8fafc;
+  --color-surface-2: #f1f5f9;
+  --color-surface-3: #e2e8f0;
+  --color-hairline: rgba(15, 23, 42, 0.12);
+  --color-hairline-soft: rgba(15, 23, 42, 0.08);
+  --color-ink: #0f172a;
+  --color-ink-muted: #475569;
+  --color-ink-subtle: #64748b;
+  --color-accent-blue: #0f5ce6;
+  --color-inverse-canvas: #000000;
+  --color-inverse-ink: #ffffff;
+  --color-semantic-error: #c7224e;
+  --color-semantic-success: #0f9f6e;
+}
